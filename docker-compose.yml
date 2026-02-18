@@ -27,7 +27,7 @@ services:
     ports:
       - "3000:3000"
     environment:
-      - NEXT_PUBLIC_API_URL=http://localhost:5000/api
+      - NEXT_PUBLIC_API_URL=http://54.206.125.172:5000/api
     depends_on:
       - backend
 
